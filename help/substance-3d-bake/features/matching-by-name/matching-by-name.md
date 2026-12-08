@@ -14,9 +14,7 @@ source-git-commit: d57629bee333101dd9f40f30ed24ff84b6b8c6f1
 workflow-type: tm+mt
 source-wordcount: '739'
 ht-degree: 0%
-
 ---
-
 
 # 名前による照合
 
@@ -75,29 +73,29 @@ ht-degree: 0%
 | <ul data-preserve-html="true"><li data-preserve-html="true">Head_low</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">Head_high</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">head_high</li></ul> |
 | <ul data-preserve-html="true"><li data-preserve-html="true">Leg_low_top</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">Leg_high</li><li data-preserve-html="true">Leg_high_top</li><li data-preserve-html="true">Leg_high_high_top</li></ul> | <ul data-preserve-html="true"><li data-preserve-html="true">Leg_top_high</li></ul> |
 
-## パン屋の設置方法
+## ベイカーの設定方法
 
 ### 名前による一致を有効にする
 
-名前による一致は、Baker設定の[共通パラメーター](../../bakers-settings/common-parameters/common-parameters.md)で有効にできます。
+名前による一致は、次のベイカー設定の[共通パラメーター](../../bakers-settings/common-parameters/common-parameters.md)で有効にできます：
 
 | *ソフトウェア* | *構成の設定* |
 | --- | --- |
-| **Substance Painter** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     (テクスチャセット(Texture Set)設定を使用して)ベイクウィンドウを開きます。    </li> <li class="step" data-preserve-html="true">     共通パラメータを表示します。    </li> <li class="step" data-preserve-html="true">     設定<strong>一致</strong>を「常に」から「メッシュ名で」に変更します。<br/> <img data-preserve-html="true" src="../../assets/baking-match-setting-sp.png"/>    </li> </ol> |
-| **Substance Designer** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     ベイクウィンドウを開きます（Explorerウィンドウでリンクされたメッシュを右クリックして開きます）。    </li> <li class="step" data-preserve-html="true">     設定<strong>一致</strong>を「常に」から「メッシュ名で」に変更します。<br/> <br/>    </li> </ol> |
+| **Substance Painter** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     テクスチャセット設定からベイクウィンドウを開きます。    </li> <li class="step" data-preserve-html="true">     共通パラメータを表示します。    </li> <li class="step" data-preserve-html="true">     設定<strong>一致</strong>を「常に」から「メッシュ名で」に変更します。<br/> <img data-preserve-html="true" src="../../assets/baking-match-setting-sp.png"/>    </li> </ol> |
+| **Substance Designer** | <ol class="steps" data-preserve-html="true"> <li class="step" data-preserve-html="true">     ベイクウィンドウを開きます（エクスプローラーウィンドウでリンクされたメッシュを右クリックします）。    </li> <li class="step" data-preserve-html="true">     設定<strong>一致</strong>を「常に」から「メッシュ名で」に変更します。<br/> <br/>    </li> </ol> |
 
 ### サフィックス名の変更
 
 デフォルトの接尾辞は\_lowと\_highで、以下のように変更できます。
 
-* **Substance Painter**: [ベイクウィンドウ](../../getting-started/software-interface/3d-painter/substance-3d-painter.md)で、共通パラメーター内にあります。
-* **Substance Designer**: [プロジェクト設定](https://experienceleague.adobe.com/ja/docs/substance-3d-designer/using/workspace/preferences/project-settings)で、ベイク処理の設定の下にあります。
+* **Substance Painter**: [ベイクウィンドウ](../../getting-started/software-interface/3d-painter/substance-3d-painter.md)の共通パラメーター内。
+* **Substance Designer**: [プロジェクト設定](https://experienceleague.adobe.com/ja/docs/substance-3d-designer/using/workspace/preferences/project-settings)で、烘焙設定の下にあります。
 
-## zBrushのHigh-polyメッシュ
+## zBrushの高ポリゴンメッシュ
 
-zBrushから書き出されたHigh-polyメッシュは、[名前によるマッチング]機能を使用してベイク処理に使用できますが、次のような設定になります。
+zBrushから書き出されたhigh-poly メッシュは、[名前による一致]機能を使用してベイクに使用できますが、次のような場合があります。
 
 | *ファイル形式* | *説明* |
 | --- | --- |
-| **FBX** | 有効/無効にする特定のパラメータがないため、メッシュファイルをそのまま使用できます。 |
-| **オブジェクト** | zBrushで書き出されたOBJファイルは、既定では&#x200B;**名前による一致**&#x200B;で機能しません。 代わりに、メッシュファイル名を使用してメッシュを名前で一致させるようSubstance Painterに指示することもできます。そのためには、次のことを確認してください。<ol data-preserve-html="true"><li data-preserve-html="true"><strong>各</strong>サブツールのグループ(Grp)パラメーターを<strong>無効</strong>にします。</li><li data-preserve-html="true">OBJファイルを適切に<strong>名前</strong>にします（例： <strong>body_high.obj</strong>）。</li></ol> ![](../../assets/zbrush-setting.png) |
+| **FBX** | 有効/無効にするパラメーターはありません。メッシュファイルをそのまま使用できます。 |
+| **OBJ** | zBrushで書き出したOBJファイルは、既定では&#x200B;**名前で一致**&#x200B;では機能しません。 代わりに、Substance Painterに対して、メッシュを名前で照合するためにメッシュファイル名を使用するよう指示することもできます。そのためには、次のことを確認してください。<ol data-preserve-html="true"><li data-preserve-html="true"><strong>各</strong>サブツールのグループ(Grp)パラメーターを<strong>無効</strong>にします。</li><li data-preserve-html="true">OBJファイルを適切に<strong>名前</strong>します（例： <strong>body_high.obj</strong>）。</li></ol> ![](../../assets/zbrush-setting.png) |
